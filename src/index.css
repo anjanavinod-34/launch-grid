@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+
+
+* {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+    
+    
+}
+.parallax {
+  transform: translateY(calc(var(--scroll, 0) * -0.18));
+  transition: transform 0.1s linear;
+}
+.embla {
+  overflow: hidden;
+}
+
+.embla__container {
+  display: flex;
+}
+
+.embla__slide {
+  flex: 0 0 100%;
+  position: relative;
+}
